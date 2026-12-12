@@ -1,0 +1,3 @@
+2|true|TAREA 1
+3|false|TAREA 2
+4|false|Tarea 3
